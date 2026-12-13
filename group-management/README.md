@@ -20,7 +20,8 @@ then assign group members and owners.
 - Added a description for clarity.
 - Verified the group was created.
 
-<img width="1451" height="1064" alt="group-management 01" src="https://github.com/user-attachments/assets/8d0464c3-8d42-4126-8645-8aaf85dcc12e" />
+
+<img width="1451" height="1064" alt="group-management 01" src="https://github.com/user-attachments/assets/c8c2d73a-f90d-4a90-ac2e-dca0fb4f8723" />
 
 
 ### Add a Group Member
@@ -28,7 +29,9 @@ then assign group members and owners.
 - Added the Cloud Student account to the group.
 - Verified the user appeared in the Members list.
 
-<img width="1467" height="1208" alt="group-management 02" src="https://github.com/user-attachments/assets/ab1c80cf-db7d-4c62-b9ca-a31bfa32ee70" />
+
+<img width="1467" height="1208" alt="group-management 02" src="https://github.com/user-attachments/assets/e9c214cf-2431-4ef9-a52b-f70fab64589e" />
+
 
 
 ### Assign a Group Owner
@@ -36,7 +39,9 @@ then assign group members and owners.
 - Assigned a different user as an owner of the group.
 - Verified the account appeared in the Owners list.
 
-<img width="1269" height="1698" alt="group-management 03" src="https://github.com/user-attachments/assets/f84789d6-9f61-4779-bed9-887e995de1d0" />
+
+<img width="1269" height="1698" alt="group-management 03" src="https://github.com/user-attachments/assets/5691fee8-d32e-4415-af75-7bd2a08599b6" />
+
 
 
 ## SECURITY CONCEPTS
