@@ -1,9 +1,9 @@
-**Microsoft Entra ID User Lifecycle Management**
+# Microsoft Entra ID User Lifecycle Management
 
-**OVERVIEW**<br>
+## OVERVIEW<br>
 Create, update, reset passwords, revoke sessions, and delete user accounts in Microsoft Entra ID.
 
-**OBJECTIVES**
+## OBJECTIVES
 - Create Microsoft Entra ID user accounts.
 - Modify user account properties.
 - Reset user passwords.
@@ -12,8 +12,8 @@ Create, update, reset passwords, revoke sessions, and delete user accounts in Mi
 - Review deleted accounts and recovery options.
 
 
-**IMPLEMENTATION**
-- Create User Accounts
+## IMPLEMENTATION
+### Create User Accounts
   - Created over 25 user accounts in Microsoft Entra ID.
   - Verified all accounts appeared in Users directory.
 
@@ -23,7 +23,7 @@ Create, update, reset passwords, revoke sessions, and delete user accounts in Mi
 
 
 
-**Modify User Properties**
+### Modify User Properties
   - Updated user information, including first name, last name, job title, and department.
   - Verified the changes were saved.
   
@@ -33,7 +33,7 @@ Create, update, reset passwords, revoke sessions, and delete user accounts in Mi
 
 
 
-**Reset Password & Revoke User Sessions**
+### Reset Password & Revoke User Sessions
   - Reset user passwords and generated temporary passwords.
   - Revoked user sign- in sessions.
   
@@ -43,7 +43,7 @@ Create, update, reset passwords, revoke sessions, and delete user accounts in Mi
 
 
 
-**Delete & Restore a User Account**
+### Delete & Restore a User Account
   - Deleted user accounts and verified they appeared under Deleted users.
   - Reviewed options and restored a deleted user account.
   - Verified it appeared in the Users directory.
@@ -55,7 +55,7 @@ Create, update, reset passwords, revoke sessions, and delete user accounts in Mi
 
 
 
-**SECURITY CONCEPTS**
+## SECURITY CONCEPTS
 - User Provisioning: Create accounts to enable user access to organizational resources.
 - Account Management: Maintain accurate user information and resetting passwords.
 - Session Revocation: Invalidate sign- in sessions when access needs to be restricted.
@@ -63,12 +63,12 @@ Create, update, reset passwords, revoke sessions, and delete user accounts in Mi
 - Account Recovery: Understand how deleted accounts can be restored.
 
 
-**CHALLENGES & TROUBLESHOOTING**
+## CHALLENGES & TROUBLESHOOTING
 - **Challenge**: Unable to create users in the initial Azure sandbox because the account lacked the required administrative permissions.
 - **Resolution**: Used a lab environment with the necessary permissions to complete the exercises.
 
 
-**LESSONS LEARNED**
+## LESSONS LEARNED
 - Gained hands- on experience managing user accounts in Microsoft Entra ID.
 - Repeated the exercises 25 times to build mental "muscle memory" for common tasks.
 - Became more comfortable navigating Microsoft Entra ID and managing user accounts throughout their lifecycle.
